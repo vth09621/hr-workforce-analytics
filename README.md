@@ -1,6 +1,13 @@
 # hr workforce analytics
+
 HR Workforce Analytics project using SQL and Tableau — employee, salary, department, hiring and workforce analysis.
-# HR Workforce Analytics Dashboard
+
+Developed a workforce analytics project covering employee distribution by city, salary bands, departments, gender, and hiring trends.
+
+Used SQL to analyse workforce patterns and compare employee and departmental metrics.
+
+Documented a data preparation workflow involving CSV data, Python-based cleaning, and a Tableau dashboard.
+
 
 ## Project Overview
 An HR analytics project built using PostgreSQL and Tableau.
@@ -9,6 +16,7 @@ Raw CSV Files -> Python (Pandas/Cleaning) -> Cleaned Dataset / Processed Storage
 
 
 ## Tools Used
+- Python
 - PostgreSQL
 - Tableau
 - SQL
