@@ -75,7 +75,7 @@ ORDER BY hire_date;
 ---
 ========================================
 
--- 02 — DEPARTMENT ANALYSIS
+-- 02 — DEPARTMENT ANALYSIS --
    ==========================
 
 -- Q6. Find the employee count per department.
